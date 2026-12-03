@@ -78,7 +78,7 @@
 
 * 2024-Present: Section Editor, Discover Sustainability, Springer Nature (https://link.springer.com/journal/43621)
 
-* 2025-Present: Associate Editor, Journal of Cleaner Production, Elsevier (https://www.sciencedirect.com/journal/journal-of-cleaner-production)
+* 2025-2026: Associate Editor, Journal of Cleaner Production, Elsevier (https://www.sciencedirect.com/journal/journal-of-cleaner-production)
 
 * 2026-Present: Senior Deputy Editor, International Journal of Sustainability in Higher Education, Emerald Publishing (https://www.emeraldgrouppublishing.com/journal/ijshe)
 
